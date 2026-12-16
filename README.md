@@ -1,4 +1,4 @@
-# [Dashboard Name] Data
+# CT Health Foundation Dashboard Data
 
 Data behind the CT Health Foundation dashboard, covering health care access, coverage, costs, and maternal health in Connecticut.
 
@@ -6,11 +6,7 @@ Data behind the CT Health Foundation dashboard, covering health care access, cov
 **Last updated:** [December 2026]
 
 ## What's in this repository
-
-| File | Description |
-|---|---|
-| `[filename].xlsx` | The full dataset and documentation |
-
+**CT Health Foundation Dashboard_Dataset and Dictionary.xlsx**
 The workbook has four sheets:
 
 - **Cover Page:** what's in the workbook, how to use the dataset, what each column means, and key cautions.
