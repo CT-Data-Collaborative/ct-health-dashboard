@@ -4,6 +4,7 @@ Data behind the CT Health Foundation dashboard, covering health care access, cov
 
 **Dashboard:** [CT Health Dashboard](https://public.tableau.com/app/profile/connecticut.state.data.center/viz/CTHealthDashboard/FullDashboard)
 
+
 **Last updated:** December 2026
 
 
