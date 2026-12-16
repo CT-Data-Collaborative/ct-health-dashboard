@@ -2,8 +2,10 @@
 
 Data behind the CT Health Foundation dashboard, covering health care access, coverage, costs, and maternal health in Connecticut.
 
-**Dashboard:** [link to Tableau dashboard]https://public.tableau.com/app/profile/connecticut.state.data.center/viz/CTHealthDashboard/FullDashboard
-**Last updated:** [December 2026]
+**Dashboard:** [CT Health Dashboard](https://public.tableau.com/app/profile/connecticut.state.data.center/viz/CTHealthDashboard/FullDashboard)
+
+**Last updated:** December 2026
+
 
 ## What's in this repository
 **CT Health Foundation Dashboard_Dataset and Dictionary.xlsx**
